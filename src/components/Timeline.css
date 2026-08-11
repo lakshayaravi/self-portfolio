@@ -1,0 +1,177 @@
+.timeline-section {
+    min-height: 100vh;
+    padding: 100px 8%;
+    background: #07111F;
+    color: #fff;
+}
+
+/* Section Heading */
+
+.timeline-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.timeline-heading h4 {
+    color: #00d4ff;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.timeline-heading h2 {
+    font-size: 44px;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+/* Timeline */
+
+.timeline {
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.timeline::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    background: linear-gradient(#00d4ff, #7c3aed);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+/* Timeline Item */
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+}
+
+.timeline-item.left {
+    left: 0;
+}
+
+.timeline-item.right {
+    left: 50%;
+}
+
+/* Timeline Card */
+
+.timeline-content {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 25px;
+    transition: 0.4s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(0,212,255,.35);
+}
+
+/* Icon */
+
+.timeline-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg,#00d4ff,#7c3aed);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+/* Year */
+
+.year {
+    display: inline-block;
+    color: #00d4ff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Text */
+
+.timeline-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    color: #cfcfcf;
+    line-height: 1.8;
+}
+
+/* Mobile */
+
+@media (max-width:900px) {
+
+    .timeline-section {
+        padding: 80px 6%;
+    }
+
+    .timeline::after {
+        left: 30px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        left: 0 !important;
+        padding-left: 80px;
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-heading h2 {
+        font-size: 36px;
+    }
+
+}
+
+@media (max-width:600px) {
+
+    .timeline-section {
+        padding: 70px 5%;
+    }
+
+    .timeline-heading h2 {
+        font-size: 30px;
+    }
+
+    .timeline::after {
+        left: 20px;
+    }
+
+    .timeline-item {
+        padding-left: 60px;
+    }
+
+    .timeline-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .timeline-content h3 {
+        font-size: 20px;
+    }
+
+    .timeline-content p {
+        font-size: 15px;
+    }
+
+}
