@@ -1,16 +1,52 @@
-/* Smooth Scroll */
+/* ================================
+   Smooth Scroll
+================================ */
+
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
-/* Custom Scrollbar */
+/* ================================
+   Reset
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   Body
+================================ */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #07111f;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ================================
+   Sections
+================================ */
+
+section {
+  padding: 100px 8%;
+  scroll-margin-top: 80px;
+}
+
+/* ================================
+   Custom Scrollbar - Chrome / Edge
+================================ */
 
 ::-webkit-scrollbar {
   width: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #07111F;
+  background: #07111f;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -22,45 +58,11 @@ html {
   background: linear-gradient(180deg, #00b4d8, #9d4edd);
 }
 
-/* Firefox */
+/* ================================
+   Firefox Scrollbar
+================================ */
+
 html {
   scrollbar-width: thin;
-  scrollbar-color: #00d4ff #07111F;
-}
-/* Reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* Body */
-body {
-  font-family: "Poppins", sans-serif;
-  background: #07111F;
-  color: white;
-  overflow-x: hidden;
-}
-
-/* Section spacing */
-section {
-  padding: 100px 8%;
-}
-
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #07111F;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #00d4ff;
-  border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #00a8cc;
+  scrollbar-color: #00d4ff #07111f;
 }

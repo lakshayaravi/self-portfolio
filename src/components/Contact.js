@@ -58,6 +58,7 @@ function Contact() {
           </div>
 
           <div className="social-links">
+
             <a
               href="https://github.com/"
               target="_blank"
@@ -67,7 +68,7 @@ function Contact() {
             </a>
 
             <a
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -75,20 +76,18 @@ function Contact() {
             </a>
 
             <a
-              href="https://instagram.com/"
+              href="https://www.instagram.com/"
               target="_blank"
               rel="noopener noreferrer"
             >
               Instagram
             </a>
+
           </div>
 
         </div>
 
-        <form
-          className="contact-form"
-          onSubmit={handleSubmit}
-        >
+        <form className="contact-form" onSubmit={handleSubmit}>
 
           <input
             type="text"

@@ -62,7 +62,7 @@ function Hero() {
         <div className="social-icons">
 
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/lakshayaravi"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -70,14 +70,14 @@ function Hero() {
           </a>
 
           <a
-            href="https://linkedin.com/in/yourusername"
+            href="https://www.linkedin.com/in/lakshayaravi23/"
             target="_blank"
             rel="noopener noreferrer"
           >
             LinkedIn
           </a>
 
-          <a href="mailto:yourmail@gmail.com">
+          <a href="rlakshaya1002@gmail.com">
             Email
           </a>
 

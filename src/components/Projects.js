@@ -3,18 +3,20 @@ import "./Projects.css";
 
 import water from "../Assets/Images/dashboard.png.jpeg";
 import music from "../Assets/Images/pic6.jpeg";
-import chatbot from "../Assets/Images/pic7.jpeg";
-import tracker from "../Assets/Images/pic8.jpeg";
+import chatbot from "../Assets/Images/pic8.jpeg";
+import stopwatch from "../Assets/Images/pic7.jpeg";
 
 const projects = [
   {
     title: "Ward Water Supply Dashboard",
     image: water,
     description:
-    "Smart dashboard for monitoring ward-wise water distribution using React, Flask and SQLite.",
+      "Smart dashboard for monitoring ward-wise water distribution using React, Flask and SQLite.",
     tech: ["React", "Flask", "SQLite"],
-    github: "#",
-    demo: "#",
+    github:
+      "https://github.com/lakshayaravi/Ward-Water-Supply-Dashboard",
+    demo:
+      "https://drive.google.com/file/d/1aMBSaiPADuu81H-HhO_b1V2F8PKTPYHL/view",
     featured: true,
   },
 
@@ -22,10 +24,9 @@ const projects = [
     title: "MusicStream",
     image: music,
     description:
-      "Modern music streaming landing page built using React.js.",
+      "Modern music streaming landing page built using React.js with a clean and responsive user interface.",
     tech: ["React", "CSS"],
-    github: "#",
-    demo: "#",
+    github: "https://github.com/lakshayaravi/music-stream",
   },
 
   {
@@ -34,18 +35,19 @@ const projects = [
     description:
       "An intelligent AI chatbot developed using Java Swing and NLP concepts. It provides interactive conversations with a user-friendly desktop interface.",
     tech: ["Java", "Java Swing", "NLP"],
-    github: "#",
-    demo: "#",
+    github:
+      "https://github.com/lakshayaravi/codealpha_tasks",
+    demo:
+      "https://www.linkedin.com/in/lakshayaravi23/recent-activity/all/",
   },
 
   {
-    title: "Smart Skill Tracker",
-    image: tracker,
+    title: "Dynamic Stopwatch",
+    image: stopwatch,
     description:
-      "Student internship and skill tracking portal.",
+      "Interactive stopwatch application with start, pause, reset and real-time timer functionality.",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "#",
-    demo: "#",
+    github: "https://github.com/lakshayaravi/dynamic-stopwatch",
   },
 ];
 
@@ -61,9 +63,12 @@ function Projects() {
       <div className="project-grid">
 
         {projects.map((project, index) => (
-
           <div
-            className={project.featured ? "project-card featured" : "project-card"}
+            className={
+              project.featured
+                ? "project-card featured"
+                : "project-card"
+            }
             key={index}
           >
 
@@ -74,7 +79,10 @@ function Projects() {
             )}
 
             <div className="project-image">
-              <img src={project.image} alt={project.title} />
+              <img
+                src={project.image}
+                alt={project.title}
+              />
             </div>
 
             <div className="project-content">
@@ -91,32 +99,33 @@ function Projects() {
 
               <div className="project-buttons">
 
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub
+                  </a>
+                )}
 
-                <a
-                  href={project.demo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Live Demo
-                </a>
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo
+                  </a>
+                )}
 
               </div>
 
             </div>
-
           </div>
-
         ))}
 
       </div>
-
     </section>
   );
 }

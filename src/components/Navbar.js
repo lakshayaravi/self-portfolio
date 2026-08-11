@@ -21,61 +21,137 @@ function Navbar() {
     setMenuOpen(false);
   };
 
+  const scrollToSection = (id) => {
+    const section = document.getElementById(id);
+
+    if (section) {
+      section.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+
+    setMenuOpen(false);
+  };
+
   return (
     <nav className={sticky ? "navbar sticky" : "navbar"}>
 
+      {/* Logo */}
       <div className="logo">
-        <a href="#home" onClick={closeMenu}>
+        <a
+          href="#home"
+          onClick={(e) => {
+            e.preventDefault();
+            scrollToSection("home");
+          }}
+        >
           <span>L</span>akshaya
         </a>
       </div>
 
+      {/* Navigation */}
       <ul className={menuOpen ? "nav-links active" : "nav-links"}>
 
         <li>
-          <a href="#home" onClick={closeMenu}>
+          <a
+            href="#home"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("home");
+            }}
+          >
             Home
           </a>
         </li>
 
         <li>
-          <a href="#about" onClick={closeMenu}>
+          <a
+            href="#about"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("about");
+            }}
+          >
             About
           </a>
         </li>
 
         <li>
-          <a href="#skills" onClick={closeMenu}>
+          <a
+            href="#skills"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("skills");
+            }}
+          >
             Skills
           </a>
         </li>
 
         <li>
-          <a href="#projects" onClick={closeMenu}>
+          <a
+            href="#projects"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("projects");
+            }}
+          >
             Projects
           </a>
         </li>
 
         <li>
-          <a href="#timeline" onClick={closeMenu}>
+          <a
+            href="#timeline"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("timeline");
+            }}
+          >
             Timeline
           </a>
         </li>
 
         <li>
-          <a href="#certificates" onClick={closeMenu}>
+          <a
+            href="#certificates"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("certificates");
+            }}
+          >
             Certificates
           </a>
         </li>
 
         <li>
-          <a href="#contact" onClick={closeMenu}>
+          <a
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("contact");
+            }}
+          >
             Contact
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="#footer"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("footer");
+            }}
+          >
+            Footer
           </a>
         </li>
 
       </ul>
 
+      {/* Mobile Menu */}
       <div
         className="menu-icon"
         onClick={() => setMenuOpen(!menuOpen)}

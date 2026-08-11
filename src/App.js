@@ -24,13 +24,34 @@ function App() {
           <Navbar />
 
           <main>
-            <Hero />
-            <About />
-            <Skills />
-            <Projects />
-            <Timeline />
-            <Certificates />
-            <Contact />
+            <section id="home">
+              <Hero />
+            </section>
+
+            <section id="about">
+              <About />
+            </section>
+
+            <section id="skills">
+              <Skills />
+            </section>
+
+            <section id="projects">
+              <Projects />
+            </section>
+
+            <section id="timeline">
+              <Timeline />
+            </section>
+
+            <section id="certificates">
+              <Certificates />
+            </section>
+
+            <section id="contact">
+              <Contact />
+            </section>
+            
           </main>
 
           <Footer />

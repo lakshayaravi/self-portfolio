@@ -2,7 +2,6 @@ import React from "react";
 import "./Footer.css";
 
 function Footer() {
-
   const scrollTop = () => {
     window.scrollTo({
       top: 0,
@@ -11,8 +10,9 @@ function Footer() {
   };
 
   return (
-    <footer className="footer">
+    <footer className="footer" id="footer">
 
+      {/* Logo */}
       <div className="footer-logo">
         <h1>
           <span>L</span>akshaya
@@ -23,6 +23,7 @@ function Footer() {
         </p>
       </div>
 
+      {/* Navigation Links */}
       <div className="footer-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -31,6 +32,7 @@ function Footer() {
         <a href="#contact">Contact</a>
       </div>
 
+      {/* Social Links */}
       <div className="footer-social">
 
         <a
@@ -42,7 +44,7 @@ function Footer() {
         </a>
 
         <a
-          href="https://linkedin.com/"
+          href="https://www.linkedin.com/"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -50,7 +52,7 @@ function Footer() {
         </a>
 
         <a
-          href="https://instagram.com/"
+          href="https://www.instagram.com/lakshaya.ravi?igsh=MnNvdnZtbG14ejNv"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -63,6 +65,10 @@ function Footer() {
 
       </div>
 
+      {/* Divider */}
+      <hr />
+
+      {/* Bottom Section */}
       <div className="footer-bottom">
 
         <p>
@@ -72,6 +78,7 @@ function Footer() {
         <button
           className="top-btn"
           onClick={scrollTop}
+          aria-label="Back to top"
         >
           ↑
         </button>

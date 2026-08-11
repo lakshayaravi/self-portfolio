@@ -5,15 +5,17 @@ function About() {
   return (
     <section className="about" id="about">
 
+      {/* Section Title */}
       <div className="about-title">
         <h4>Get To Know</h4>
         <h2>About Me</h2>
       </div>
 
+      {/* About Content */}
       <div className="about-container">
 
+        {/* Left Side */}
         <div className="about-left">
-
           <div className="about-card">
 
             <h3>Hello 👋</h3>
@@ -31,9 +33,9 @@ function About() {
             </p>
 
           </div>
-
         </div>
 
+        {/* Right Side */}
         <div className="about-right">
 
           <div className="info-card">
@@ -61,9 +63,9 @@ function About() {
           </div>
 
         </div>
-
       </div>
 
+      {/* Statistics */}
       <div className="stats">
 
         <div className="stat-card">
